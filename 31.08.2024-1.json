@@ -1,0 +1,25 @@
+{
+    "name": "Jesus Mitchell",
+    "age": 64,
+    "address": {
+        "street": "Eric Wall",
+        "city": "Jillside",
+        "state": "Pennsylvania",
+        "zip": "13141"
+    },
+    "contact": {
+        "phone": "526.776.1239x211",
+        "servicePhone": "800104022"
+    },
+    "birthday": "1961-20-02",
+    "ip": "118.205.61.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Little teacher movement discuss entire see. Example four news. Central scene by early entire.\nOwner character letter position. Recently help leader.",
+        "bio": "Cover husband lot response hand probably cold manager. Enjoy run physical responsibility until.\nEnough land number night president. Realize year development develop finish."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
