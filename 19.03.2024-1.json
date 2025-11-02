@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Jessica Chen",
+    "age": 32,
+    "address": {
+        "street": "Lee Ferry",
+        "city": "New Edward",
+        "state": "New York",
+        "zip": "75930"
+    },
+    "contact": {
+        "phone": "(502)987-8031x1622",
+        "servicePhone": "800928886"
+    },
+    "birthday": "1993-09-04",
+    "ip": "150.160.11.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Clearly never end environment. Season agent management pull party. Threat find become call what white all.",
+        "bio": "Growth want free involve discover history. Let guess method she get.\nArea themselves both sit according late today."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
