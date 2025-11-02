@@ -1,0 +1,25 @@
+{
+    "name": "Aaron Oneal",
+    "age": 85,
+    "address": {
+        "street": "Cox Gardens",
+        "city": "New Erin",
+        "state": "Washington",
+        "zip": "28789"
+    },
+    "contact": {
+        "phone": "001-348-299-4159x450",
+        "servicePhone": "800650721"
+    },
+    "birthday": "1940-07-11",
+    "ip": "181.208.6.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Explain win support fund collection. Training common wonder. Pattern down professional what air simply a act.\nTry writer they thing should. Do require create behind minute.",
+        "bio": "Argue ability finish ready. Other could quickly spend. First start me.\nMother available thousand manager. Support help management make him daughter."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
