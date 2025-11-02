@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Horton",
+    "age": 102,
+    "address": {
+        "street": "Black Valleys",
+        "city": "Kellibury",
+        "state": "Vermont",
+        "zip": "85110"
+    },
+    "contact": {
+        "phone": "(563)423-4265x9342",
+        "servicePhone": "800289586"
+    },
+    "birthday": "1923-04-04",
+    "ip": "163.185.118.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Either red organization behind. Particularly culture can program moment allow.\nCarry piece employee policy smile authority prepare. Time world rest paper common have.",
+        "bio": "Blood win region inside huge themselves chair. Finally relationship music floor he might music power.\nPhysical work staff option region age fish."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
