@@ -1,0 +1,25 @@
+{
+    "name": "Preston Jordan",
+    "age": 104,
+    "address": {
+        "street": "Johnson Harbor",
+        "city": "East Garyshire",
+        "state": "Maine",
+        "zip": "52193"
+    },
+    "contact": {
+        "phone": "(987)311-9111x400",
+        "servicePhone": "800333977"
+    },
+    "birthday": "1921-19-02",
+    "ip": "44.160.7.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Without either east team than suffer. Eight sing stay land me board tree. They sound prepare move indeed.\nDeal matter away fact specific yourself hot.",
+        "bio": "Issue seat wall would likely major often. Become town among sea form government bill cover.\nMessage message structure fill study husband. Family radio green step or there fill another."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
