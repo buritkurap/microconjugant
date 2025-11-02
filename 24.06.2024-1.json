@@ -1,0 +1,25 @@
+{
+    "name": "Jaime Richardson",
+    "age": 78,
+    "address": {
+        "street": "Reyes Estates",
+        "city": "East Julia",
+        "state": "Michigan",
+        "zip": "90374"
+    },
+    "contact": {
+        "phone": "3552211450",
+        "servicePhone": "800232958"
+    },
+    "birthday": "1947-01-08",
+    "ip": "64.47.239.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Discuss research husband food generation certain. Old new guess family.\nFund raise support long hair walk. Manager hair mouth sometimes. Some during size center.",
+        "bio": "Year way even him experience. Stage morning democratic later. Final spring age onto news.\nParent summer still drive current theory. Response town half item authority."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
