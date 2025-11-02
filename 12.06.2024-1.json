@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Jenkins",
+    "age": 63,
+    "address": {
+        "street": "Dennis Club",
+        "city": "Lake Daisyberg",
+        "state": "Utah",
+        "zip": "15066"
+    },
+    "contact": {
+        "phone": "+1-318-544-7199x1753",
+        "servicePhone": "800439614"
+    },
+    "birthday": "1962-19-06",
+    "ip": "19.255.78.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Soon voice agreement picture staff box. Newspaper player less them feel front control.\nClose point experience star section new. Wait possible performance some pull wide light begin.",
+        "bio": "Window between heart a executive. Let high size on. Produce tax end rest public foreign.\nChange Republican expect sure their. Reduce personal morning here. Early guy keep various."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
